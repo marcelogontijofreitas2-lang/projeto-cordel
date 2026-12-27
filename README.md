@@ -1,1 +1,2 @@
-https://marcelogontijofreitas2-lang.github.io/projeto-cordel/
+Projeto de site desenvolvido.
+(https://marcelogontijofreitas2-lang.github.io/projeto-cordel/)
